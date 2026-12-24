@@ -1,0 +1,12 @@
+[
+  {"id": "note-1", "title": "Reducing customer churn", "text": "Customer churn rises when onboarding is slow and users never reach the core feature. Track cancellation reasons, contact at-risk accounts early, and improve activation to retain customers and reduce churn."},
+  {"id": "note-2", "title": "Vector database basics", "text": "A vector database stores embeddings and finds nearest neighbours by cosine similarity, enabling semantic search over text, images and other unstructured data."},
+  {"id": "note-3", "title": "Healthy breakfast ideas", "text": "Oats with berries, Greek yoghurt and nuts make a filling breakfast with protein, fibre and slow-release energy for the morning."},
+  {"id": "note-4", "title": "Python testing with pytest", "text": "Write small unit tests with pytest, use fixtures for shared setup, and run the suite in continuous integration on every commit."},
+  {"id": "note-5", "title": "Docker Compose for local development", "text": "Docker Compose defines services, ports and volumes in one YAML file so a whole development stack starts with a single command."},
+  {"id": "note-6", "title": "Travel packing checklist", "text": "Pack travel documents, chargers, medication, weather-appropriate clothes and a spare change of outfit in hand luggage."},
+  {"id": "note-7", "title": "Improving search relevance", "text": "Combine keyword matching with semantic embeddings, evaluate ranking quality with labelled queries, and tune top-k results for users."},
+  {"id": "note-8", "title": "Personal budgeting", "text": "Track monthly income and spending, build an emergency fund, automate savings and review subscriptions to stay within budget."},
+  {"id": "note-9", "title": "Gardening in small spaces", "text": "Herbs, salad leaves and tomatoes grow well in pots on a sunny balcony with regular watering and good compost."},
+  {"id": "note-10", "title": "Machine learning embeddings", "text": "Embeddings turn words and documents into dense vectors where similar meanings sit close together, which powers recommendation and retrieval systems."}
+]
